@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026학년도 중학생 직업체험캠프 참가신청서</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; background: #f5f5f3; color: #1a1a1a; font-size: 16px; line-height: 1.7; }
+  .form-wrap { max-width: 640px; margin: 0 auto; padding: 2rem 1rem 4rem; }
+  .header { text-align: center; padding: 2rem 1.5rem 1.5rem; background: #f0eeea; border-radius: 12px; border: 0.5px solid #ddd; margin-bottom: 2rem; }
+  .school-badge { display: inline-block; background: #E6F1FB; color: #0C447C; font-size: 12px; font-weight: 500; padding: 4px 12px; border-radius: 8px; margin-bottom: 12px; }
+  .header h1 { font-size: 20px; font-weight: 500; line-height: 1.4; margin-bottom: 6px; color: #1a1a1a; }
+  .header-meta { font-size: 13px; color: #666; line-height: 1.8; }
+  .benefits-row { display: flex; gap: 10px; margin-bottom: 2rem; }
+  .benefit-card { flex: 1; background: #f0eeea; border: 0.5px solid #ddd; border-radius: 8px; padding: 12px 14px; }
+  .benefit-card .bc-label { font-size: 11px; color: #888; margin-bottom: 4px; }
+  .benefit-card .bc-value { font-size: 13px; font-weight: 500; color: #1a1a1a; }
+  .section-title { font-size: 14px; font-weight: 500; color: #1a1a1a; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 0.5px solid #ddd; }
+  .field-group { margin-bottom: 1.25rem; }
+  .field-label { display: block; font-size: 13px; color: #666; margin-bottom: 6px; }
+  .required { color: #E24B4A; margin-left: 2px; }
+  input[type="text"], input[type="tel"], textarea {
+    width: 100%; padding: 9px 12px;
+    border: 0.5px solid #bbb; border-radius: 8px;
+    font-size: 14px; font-family: inherit;
+    color: #1a1a1a; background: #fff;
+    outline: none; transition: border-color 0.15s;
+  }
+  input:focus, textarea:focus { border-color: #378ADD; box-shadow: 0 0 0 3px rgba(55,138,221,0.12); }
+  textarea { resize: vertical; line-height: 1.6; }
+  .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .form-section { margin-bottom: 2rem; }
+  .activity-info { border: 0.5px solid #ddd; border-radius: 12px; overflow: hidden; }
+  .activity-dept { border-bottom: 0.5px solid #ddd; }
+  .activity-dept:last-child { border-bottom: none; }
+  .dept-header { display: flex; align-items: center; gap: 8px; padding: 10px 14px; background: #f0eeea; font-size: 12px; font-weight: 500; color: #666; }
+  .dept-items { padding: 8px 14px 10px; display: flex; flex-wrap: wrap; gap: 6px; }
+  .activity-tag { display: inline-block; font-size: 12px; padding: 3px 10px; background: #fff; border: 0.5px solid #ddd; border-radius: 20px; color: #1a1a1a; }
+  .agree-box { background: #f0eeea; border: 0.5px solid #ddd; border-radius: 8px; padding: 14px 16px; font-size: 13px; color: #666; line-height: 1.7; margin-bottom: 12px; }
+  .agree-check { display: flex; align-items: center; gap: 8px; font-size: 13px; cursor: pointer; }
+  .agree-check input[type="checkbox"] { width: 16px; height: 16px; accent-color: #378ADD; cursor: pointer; }
+  .submit-btn { width: 100%; padding: 14px; background: #185FA5; color: white; border: none; border-radius: 8px; font-size: 15px; font-weight: 500; font-family: inherit; cursor: pointer; margin-top: 1.5rem; transition: background 0.15s; }
+  .submit-btn:hover { background: #0C447C; }
+  .submit-btn:disabled { background: #aaa; cursor: not-allowed; }
+  .success-state { display: none; text-align: center; padding: 3rem 1.5rem; }
+  .success-icon { width: 64px; height: 64px; background: #EAF3DE; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.25rem; font-size: 32px; }
+  .error-msg { font-size: 12px; color: #E24B4A; margin-top: 4px; display: none; }
+  .notice-box { display: flex; align-items: center; gap: 8px; padding: 10px 14px; background: #FAEEDA; border-radius: 8px; font-size: 12px; color: #633806; margin-bottom: 2rem; }
+  .hint { font-size: 12px; color: #888; margin-top: 5px; }
+  .submit-status { font-size: 13px; color: #666; text-align: center; margin-top: 10px; min-height: 20px; }
+  .summary-box { text-align: left; background: #f0eeea; border-radius: 12px; padding: 1.25rem 1.5rem; border: 0.5px solid #ddd; font-size: 13px; line-height: 2; margin-bottom: 1.5rem; }
+  .summary-box div span { color: #888; }
+  @media (max-width: 480px) {
+    .row-2 { grid-template-columns: 1fr; }
+    .benefits-row { flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+<div class="form-wrap">
+  <div class="header">
+    <div class="school-badge">김해한일여자고등학교</div>
+    <h1>2026학년도 중학생 직업체험캠프 (1차)<br>참가신청서</h1>
+    <div class="header-meta">운영 일시: 2026년 7월 11일(토) 09:30 ~ 12:30<br>장소: 김해한일여자고등학교</div>
+  </div>
+
+  <div class="notice-box">
+    ⚠️ <span>선착순 신청 마감 입니다.</span>
+  </div>
+
+  <div class="benefits-row">
+    <div class="benefit-card">
+      <div class="bc-label">참가 혜택</div>
+      <div class="bc-value">중식(푸드트럭) + 기념품 제공</div>
+    </div>
+    <div class="benefit-card">
+      <div class="bc-label">가산점</div>
+      <div class="bc-value">2027학년도 입학 전형 +5점</div>
+    </div>
+  </div>
+
+  <div id="form-body">
+    <div class="form-section">
+      <div class="section-title">참가자 정보</div>
+      <div class="row-2">
+        <div class="field-group">
+          <label class="field-label">학생 이름 <span class="required">*</span></label>
+          <input type="text" id="name" placeholder="홍길동">
+          <div class="error-msg" id="err-name">이름을 입력해주세요.</div>
+        </div>
+        <div class="field-group">
+          <label class="field-label">학번 <span class="required">*</span></label>
+          <input type="text" id="hakbun" placeholder="3101" maxlength="4">
+          <div class="hint">예: 3학년 1반 1번 → 3101</div>
+          <div class="error-msg" id="err-hakbun">학번을 입력해주세요.</div>
+        </div>
+      </div>
+      <div class="field-group">
+        <label class="field-label">학생 연락처 <span class="required">*</span></label>
+        <input type="tel" id="phone" placeholder="010-0000-0000">
+        <div class="error-msg" id="err-phone">연락처를 입력해주세요.</div>
+      </div>
+    </div>
+
+    <div class="form-section">
+      <div class="section-title">체험 활동 안내 <span style="font-size:12px; font-weight:400; color:#888;">당일 자유롭게 참여 가능</span></div>
+      <div class="activity-info">
+        <div class="activity-dept">
+          <div class="dept-header">📹 영상크리에이터과</div>
+          <div class="dept-items">
+            <span class="activity-tag">드론 체험 · 운동장</span>
+            <span class="activity-tag">즉석 사진 · 강당</span>
+          </div>
+        </div>
+        <div class="activity-dept">
+          <div class="dept-header">🏪 스마트경영과</div>
+          <div class="dept-items">
+            <span class="activity-tag">원가 마진 챌린지</span>
+            <span class="activity-tag">인간 지폐 계수기 챌린지</span>
+            <span class="activity-tag">나만의 컵 만들기</span>
+          </div>
+        </div>
+        <div class="activity-dept">
+          <div class="dept-header">🩺 보건의료행정과</div>
+          <div class="dept-items">
+            <span class="activity-tag">점자 책갈피 만들기</span>
+          </div>
+        </div>
+        <div class="activity-dept">
+          <div class="dept-header">💊 보건간호과</div>
+          <div class="dept-items">
+            <span class="activity-tag">사랑의 약 만들기</span>
+            <span class="activity-tag">피내 주사 체험</span>
+          </div>
+        </div>
+        <div class="activity-dept">
+          <div class="dept-header">🎯 동아리</div>
+          <div class="dept-items">
+            <span class="activity-tag">댄스 — ON-AIR</span>
+            <span class="activity-tag">미술 — 비즈아트</span>
+            <span class="activity-tag">창업 — 포토카드 만들기</span>
+            <span class="activity-tag">피구 — 피구동아리 체험</span>
+            <span class="activity-tag">디자인 — 무드 조명 클래스</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-section">
+      <div class="section-title">기타 문의 또는 특이사항</div>
+      <textarea id="notes" rows="3" placeholder="알레르기, 건강 상태, 기타 문의사항 등을 자유롭게 작성해주세요."></textarea>
+    </div>
+
+    <div class="form-section">
+      <div class="section-title">개인정보 수집 및 이용 동의</div>
+      <div class="agree-box">
+        김해한일여자고등학교는 직업체험캠프 운영을 위해 아래와 같이 개인정보를 수집·이용합니다.<br>
+        <strong>수집 항목:</strong> 이름, 학번, 연락처<br>
+        <strong>이용 목적:</strong> 캠프 참가 확인, 공지 발송, 가산점 처리<br>
+        <strong>보유 기간:</strong> 캠프 종료 후 1년<br><br>
+        위 사항에 동의하지 않으실 경우 참가 신청이 제한될 수 있습니다.
+      </div>
+      <label class="agree-check">
+        <input type="checkbox" id="agree-privacy">
+        <span>개인정보 수집 및 이용에 동의합니다. <span class="required">*</span></span>
+      </label>
+      <div class="error-msg" id="err-agree" style="margin-top:6px;">동의 후 신청할 수 있습니다.</div>
+    </div>
+
+    <button class="submit-btn" id="submit-btn" onclick="submitForm()">신청서 제출하기</button>
+    <div class="submit-status" id="submit-status"></div>
+    <div style="font-size:12px; color:#888; text-align:center; margin-top:12px;">
+      문의: 현여리 교사 · 070-7860-7354
+    </div>
+  </div>
+
+  <div class="success-state" id="success-state">
+    <div class="success-icon">✅</div>
+    <h2 style="font-size:18px; font-weight:500; margin-bottom:8px;">신청이 완료되었습니다!</h2>
+    <p style="font-size:14px; color:#666; line-height:1.7; margin-bottom:1.5rem;">
+      구글 시트에 접수가 완료되었습니다.<br>
+      담당 교사(현여리)가 확인 후 연락드릴 예정입니다.
+    </p>
+    <div class="summary-box" id="summary-box"></div>
+    <button class="submit-btn" onclick="resetForm()">새로 신청하기</button>
+  </div>
+</div>
+
+<script>
+const SHEET_URL = 'https://script.google.com/macros/s/AKfycbx19i2mKZ02uauzBFx5hBEbdt3kvLus36WSK5Gd11O4l79aCpuWMDGCLoq-96_sJGDh/exec';
+
+function showError(id, show) {
+  document.getElementById(id).style.display = show ? 'block' : 'none';
+}
+
+async function submitForm() {
+  let valid = true;
+  const name = document.getElementById('name').value.trim();
+  const hakbun = document.getElementById('hakbun').value.trim();
+  const phone = document.getElementById('phone').value.trim();
+  const agree = document.getElementById('agree-privacy').checked;
+
+  showError('err-name', !name); if (!name) valid = false;
+  showError('err-hakbun', !hakbun); if (!hakbun) valid = false;
+  showError('err-phone', !phone); if (!phone) valid = false;
+  showError('err-agree', !agree); if (!agree) valid = false;
+
+  if (!valid) return;
+
+  const btn = document.getElementById('submit-btn');
+  const status = document.getElementById('submit-status');
+  btn.disabled = true;
+  btn.textContent = '제출 중...';
+  status.textContent = '구글 시트에 저장하는 중입니다...';
+
+  const payload = { name, hakbun, phone, notes: document.getElementById('notes').value.trim() };
+
+  try {
+    await fetch(SHEET_URL, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    });
+
+    document.getElementById('summary-box').innerHTML = `
+      <div><span>이름</span>&nbsp;&nbsp;<strong>${name}</strong></div>
+      <div><span>학번</span>&nbsp;&nbsp;<strong>${hakbun}</strong></div>
+      <div><span>연락처</span>&nbsp;&nbsp;<strong>${phone}</strong></div>
+      <div><span>특이사항</span>&nbsp;&nbsp;<strong>${payload.notes || '없음'}</strong></div>
+    `;
+
+    document.getElementById('form-body').style.display = 'none';
+    document.getElementById('success-state').style.display = 'block';
+  } catch (err) {
+    status.textContent = '오류가 발생했습니다. 다시 시도해주세요.';
+    btn.disabled = false;
+    btn.textContent = '신청서 제출하기';
+  }
+}
+
+function resetForm() {
+  document.getElementById('form-body').style.display = 'block';
+  document.getElementById('success-state').style.display = 'none';
+  document.getElementById('name').value = '';
+  document.getElementById('hakbun').value = '';
+  document.getElementById('phone').value = '';
+  document.getElementById('notes').value = '';
+  document.getElementById('agree-privacy').checked = false;
+  const btn = document.getElementById('submit-btn');
+  btn.disabled = false;
+  btn.textContent = '신청서 제출하기';
+  document.getElementById('submit-status').textContent = '';
+}
+</script>
+</body>
+</html>
